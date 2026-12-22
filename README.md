@@ -10,7 +10,7 @@
 - [反応速度ゲーム](https://nozomioka12345-ctrl.github.io/reaction-game/)
   - HTML / CSS / JavaScript
   - 緑になったら素早く押して、反応時間をミリ秒で表示。早すぎると注意が出る
-  -  [もぐらたたき](https://nozomioka12345-ctrl.github.io/whack-a-mole/)
+- [もぐらたたき](https://nozomioka12345-ctrl.github.io/whack-a-mole/)
   - HTML / CSS / JavaScript
   - 30秒間、ランダムに出るもぐらを叩いてスコアを競う。タイマーと繰り返し処理を使用
 ## 勉強中
