@@ -13,5 +13,10 @@
 - [もぐらたたき](https://nozomioka12345-ctrl.github.io/whack-a-mole/)
   - HTML / CSS / JavaScript
   - 30秒間、ランダムに出るもぐらを叩いてスコアを競う。タイマーと繰り返し処理を使用
+- [ブロック崩し](https://nozomioka12345-ctrl.github.io/block-breaker/)
+
+  - HTML / CSS / JavaScript（Canvas）
+
+  - レベルごとにブロックの形が変わる。アイテムでボールが増えたり無敵になったりする
 ## 勉強中
 - HTML / CSS / JavaScript
